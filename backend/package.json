@@ -1,0 +1,26 @@
+{
+  "name": "deception-detection-backend",
+  "version": "1.0.0",
+  "description": "Backend API for deception detection using BERT and style-meaning conflict analysis",
+  "main": "app.py",
+  "scripts": {
+    "start": "python app.py",
+    "train": "python train.py",
+    "test": "python -m pytest tests/",
+    "install": "pip install -r requirements.txt"
+  },
+  "keywords": [
+    "deception-detection",
+    "nlp",
+    "bert",
+    "machine-learning",
+    "flask",
+    "ai"
+  ],
+  "author": "DeceptionLayer Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/deceptionlayer.git"
+  }
+}
